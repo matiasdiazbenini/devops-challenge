@@ -118,3 +118,4 @@ docker rm -f devops-challenge
 4. ¿Por qué conviene usar el SHA del commit como etiqueta?
 5. ¿Por qué el paso de limpieza debe usar `if: always()`?
 6. ¿Dónde guardarías las credenciales para publicar una imagen?
+
